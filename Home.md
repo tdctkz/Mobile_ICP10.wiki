@@ -25,7 +25,7 @@ To extract desired values, we would have to parse the string we have created. Th
 
 * **TODO 5: Add internet permission**
 
-In the AndroidManifest.xml file I added the internet permission For this code to work in the application. 
+In the AndroidManifest.xml file I added the internet permission for the code to work in the application. 
 
 ### [Output](https://github.com/tdctkz/Mobile_ICP10/tree/main/documents)
 ![](https://github.com/tdctkz/Mobile_ICP10/blob/main/documents/Output1.png)
